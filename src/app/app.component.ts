@@ -1,9 +1,13 @@
+import { HeaderComponent } from './header/header.component';
+import { RecipesComponent } from './recipes/recipes.component';
+import { ShoppingListComponent } from './shopping-list/shopping-list.component';
 import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
+  imports: [HeaderComponent, RecipesComponent, ShoppingListComponent],
   templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
+  styleUrl: './app.component.css'
 })
 export class AppComponent {
 loadedFeature = 'recipe';

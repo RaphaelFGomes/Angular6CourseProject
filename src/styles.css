@@ -1,1 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* The appDropdown directive toggles the "open" class on the dropdown container
+   (Bootstrap 3 style). Bootstrap 5 only shows a menu with the "show" class,
+   so this rule shows the menu when its container is open. */
+.open > .dropdown-menu {
+  display: block;
+  top: 100%;
+}
