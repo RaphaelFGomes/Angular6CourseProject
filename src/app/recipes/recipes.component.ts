@@ -1,11 +1,14 @@
+import { RecipeListComponent } from './recipe-list/recipe-list.component';
+import { RecipeDetailComponent } from './recipe-detail/recipe-detail.component';
 import { RecipeService } from './recipe.services';
 import { Recipe } from './recipe.model';
 import { Component, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-recipes',
+  imports: [RecipeListComponent, RecipeDetailComponent],
   templateUrl: './recipes.component.html',
-  styleUrls: ['./recipes.component.css'],
+  styleUrl: './recipes.component.css',
   providers: [RecipeService]
 })
 export class RecipesComponent implements OnInit {
